@@ -1,0 +1,5 @@
+{
+  "name": "clause",
+  "owner": { "name": "odlp" },
+  "plugins": [{ "name": "clause", "source": "./" }]
+}
