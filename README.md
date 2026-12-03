@@ -34,3 +34,25 @@ To keep plain `claude` plain and make Christmas opt-in, clone the repository ins
 git clone https://github.com/odlp/clause ~/dev/clause
 alias clause="claude --plugin-dir ~/dev/clause"
 ```
+
+## December 26th?
+
+Uninstall the plugin and remove its marketplace from a shell:
+
+```sh
+claude plugin uninstall clause
+claude plugin marketplace remove clause
+```
+
+Or, at the prompt of a Claude Code terminal session:
+
+```
+/plugin uninstall clause
+/plugin marketplace remove clause
+```
+
+If you used the alias instead, delete the `alias clause=…` line from your shell config, and the clone:
+
+```sh
+rm -rf ~/dev/clause
+```
